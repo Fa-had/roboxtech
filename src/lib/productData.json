@@ -1,0 +1,70 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Premium Wireless Headphones",
+      "price": 299.99,
+      "description": "High-quality wireless headphones with noise cancellation and 20-hour battery life. Perfect for music lovers who demand premium sound quality.",
+      "image": "/images/headphone.png",
+      "category": "Electronics",
+      "rating": 4.8,
+      "reviews": 124,
+      "features": ["Bluetooth 5.0", "Noise Cancellation", "20h Battery", "Water Resistant"]
+    },
+    {
+      "id": "2",
+      "name": "Smart Fitness Watch",
+      "price": 149.99,
+      "description": "Advanced fitness tracker with heart rate monitor and GPS tracking. Track your workouts and health metrics with precision.",
+      "image": "/images/watch.webp",
+      "category": "Wearables",
+      "rating": 4.6,
+      "reviews": 89,
+      "features": ["Heart Rate Monitor", "GPS Tracking", "Waterproof", "Sleep Tracking"]
+    },
+    {
+      "id": "3",
+      "name": "Mechanical Keyboard",
+      "price": 129.99,
+      "description": "RGB mechanical keyboard with Cherry MX switches. Perfect for gaming and typing enthusiasts.",
+      "image": "/images/keyboard.webp",
+      "category": "Accessories",
+      "rating": 4.9,
+      "reviews": 215,
+      "features": ["RGB Backlight", "Hot-swap switches", "Aluminum frame", "Compact layout"]
+    },
+    {
+      "id": "4",
+      "name": "Wireless Mouse",
+      "price": 79.99,
+      "description": "Ergonomic wireless mouse with precise sensor and long battery life. Designed for comfort during extended use.",
+      "image": "/images/mouse.jpeg",
+      "category": "Accessories",
+      "rating": 4.5,
+      "reviews": 98,
+      "features": ["Mult-device pairing", "Adjustable DPI", "Long battery life", "Ergonomic design"]
+    },
+    {
+      "id": "5",
+      "name": "4K Monitor",
+      "price": 399.99,
+      "description": "27-inch 4K UHD monitor for professionals. With 99% sRGB coverage and adjustable stand.",
+      "image": "/images/monitor.jpg",
+      "category": "Electronics",
+      "rating": 4.7,
+      "reviews": 156,
+      "features": ["3840x2160 resolution", "99% sRGB", "HDMI/DP inputs", "Adjustable stand"]
+    },
+    {
+      "id": "6",
+      "name": "Noise-Canceling Earbuds",
+      "price": 199.99,
+      "description": "Premium wireless earbuds with active noise cancellation and 12h battery life. Low latency gaming mode included.",
+      "image": "/images/earbuds.webp",
+      "category": "Audio",
+      "rating": 4.8,
+      "reviews": 342,
+      "features": ["Active ANC", "12h battery + 24h case", "Waterproof", "Low latency gaming mode"]
+    }
+  ]
+}
