@@ -1,5 +1,8 @@
 import { products } from '@/lib/productData.json'
 
+export const dynamic = 'force-static'
+
+
 export async function GET() {
   return Response.json(products)
 }
